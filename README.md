@@ -1,5 +1,6 @@
-## Hi there 👋
+## Shahbaz Satti
 
+Computer Engineering @ University of Maryland
 <!--
 **shahbazsatti/shahbazsatti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
